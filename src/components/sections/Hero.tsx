@@ -134,7 +134,7 @@ export default function Hero() {
             >
               {/* Avatar placeholder area */}
               <div
-                className="h-64 w-full flex items-center justify-center relative overflow-hidden"
+                className="h-80 w-full flex items-center justify-center relative overflow-hidden"
                 style={{
                   background:
                     "linear-gradient(145deg, #0f0f2a, #1a0533)",
@@ -151,7 +151,7 @@ export default function Hero() {
                 />
                 {/* Avatar Image */}
                 <div className="absolute inset-0 z-10 w-full h-full">
-                  <img src="/images/ak.jpeg" alt="Ankit Kumar" className="w-full h-full object-cover opacity-90 mix-blend-screen" />
+                  <img src="/images/ankit.jpeg" alt="Ankit Kumar" className="w-full h-full object-cover object-top" />
                 </div>
               </div>
 
