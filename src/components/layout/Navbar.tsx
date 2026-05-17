@@ -27,9 +27,8 @@ export default function Navbar() {
 
   return (
     <nav
-      className={`fixed w-full z-50 top-0 transition-all duration-300 ${
-        scrolled ? "bg-[#030014]/50 backdrop-blur-md border-b border-white/10" : "bg-transparent"
-      }`}
+      className={`fixed w-full z-50 top-0 transition-all duration-300 ${scrolled ? "bg-[#030014]/50 backdrop-blur-md border-b border-white/10" : "bg-transparent"
+        }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
@@ -38,7 +37,7 @@ export default function Navbar() {
               Ankit.dev
             </Link>
           </div>
-          
+
           <div className="hidden md:block">
             <div className="ml-10 flex items-baseline space-x-8">
               {navLinks.map((link) => (
@@ -52,7 +51,7 @@ export default function Navbar() {
               ))}
             </div>
           </div>
-          
+
           <div className="-mr-2 flex md:hidden">
             <button
               onClick={() => setIsOpen(!isOpen)}
